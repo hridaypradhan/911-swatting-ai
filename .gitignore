@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Data (keep real audio out of git)
+data/raw/
+*.wav
+*.mp3
+*.m4a
+*.flac
+
+# Logs
+*.log
